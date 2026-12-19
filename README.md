@@ -1,3 +1,6 @@
+<img width="962" height="734" alt="image" src="https://github.com/user-attachments/assets/de2b5113-8cea-4aa6-b59f-8339a4b434d5" />
+
+
 # WinLog2Syslog
 
 > Windows 事件日志 → Syslog 转发器，把 Windows 安全/系统/应用日志集中转发到群晖 NAS 日志中心长期留存，满足等保 2.0 审计要求。
