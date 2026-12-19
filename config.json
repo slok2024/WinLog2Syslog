@@ -1,0 +1,29 @@
+{
+  "server": "192.168.0.209",
+  "port": 514,
+  "protocol": "udp",
+  "tls_insecure_skip_verify": true,
+  "format": "rfc3164",
+  "facility": 1,
+  "hostname": "SLOK",
+  "app_name": "WinEventLog",
+  "channels": [
+    "Security",
+    "System",
+    "Application"
+  ],
+  "exclude_event_ids": [
+    7036,
+    7045
+  ],
+  "min_level": 0,
+  "poll_interval_sec": 3,
+  "state_file": "state.json",
+  "log_file": "winlog2syslog.log",
+  "connect_timeout_sec": 5,
+  "legacy_mode": "auto",
+  "max_events_per_poll": 500,
+  "spool_dir": "spool",
+  "max_spool_mb": 100,
+  "reliable": true
+}
