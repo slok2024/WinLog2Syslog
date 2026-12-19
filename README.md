@@ -21,7 +21,8 @@
 
 ### 方式一：单文件启动器（推荐）
 
-1. 下载 `WinLog2Syslog控制台.exe`，放到任意目录
+1. 从 [Releases 页面](https://github.com/slok2024/WinLog2Syslog/releases) 下载 **`WinLog2Syslog.exe`**，放到任意目录
+   - 直链：[WinLog2Syslog.exe](https://github.com/slok2024/WinLog2Syslog/releases/download/20261219/WinLog2Syslog.exe)
 2. 双击运行，首次会自动释放以下文件到同目录：
    ```
    winlog2syslog_386.exe
@@ -164,7 +165,7 @@ GOOS=windows GOARCH=386   go build -ldflags="-s -w" -o winlog2syslog_386.exe .
 pip install "pyinstaller==5.13.2"
 
 py -3.8-32 -m PyInstaller --noconfirm --onefile --windowed `
-  --name "WinLog2Syslog控制台" `
+  --name "WinLog2Syslog" `
   --add-data "%CD%\winlog2syslog_386.exe;." `
   --add-data "%CD%\winlog2syslog_amd64.exe;." `
   --add-data "%CD%\config.json;." `
@@ -178,16 +179,23 @@ py -3.8-32 -m PyInstaller --noconfirm --onefile --windowed `
 
 ## 📁 目录结构
 
+仓库源码：
 ```
 .
-├── WinLog2Syslog控制台.exe    # 单文件启动器（推荐分发这个）
-├── winlog2syslog_amd64.exe    # 64 位内核
-├── winlog2syslog_386.exe      # 32 位内核
+├── README.md                  # 本文档
 ├── config.json                # 默认配置
-├── main.go                    # 内核源码
-├── manager.py                 # 图形控制台源码
+├── main.go                    # 内核源码（Go）
+├── manager.py                 # 图形控制台源码（Python）
+├── go.mod / go.sum            # Go 依赖
 ├── 打包命令.txt               # 重新打包命令
 └── 使用与合规说明.md          # 详细部署与等保说明
+```
+
+可执行文件在 [Releases](https://github.com/slok2024/WinLog2Syslog/releases) 下载：
+```
+WinLog2Syslog.exe              # 单文件启动器（推荐，含控制台+双内核+配置）
+winlog2syslog_amd64.exe        # 64 位内核（单独使用）
+winlog2syslog_386.exe          # 32 位内核（单独使用）
 ```
 
 ---
