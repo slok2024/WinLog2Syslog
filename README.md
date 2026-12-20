@@ -1,4 +1,5 @@
-<img width="962" height="734" alt="image" src="https://github.com/user-attachments/assets/de2b5113-8cea-4aa6-b59f-8339a4b434d5" />
+<img width="962" height="734" alt="image" src="https://github.com/user-attachments/assets/0a0210fc-7d39-4b83-a1f8-428e03e9c0b5" />
+
 
 
 # WinLog2Syslog
