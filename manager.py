@@ -194,13 +194,13 @@ class WinLogGUI:
         cfg_box.pack(fill="x", padx=10, pady=(0, 8))
 
         fields = [
-            ("群晖/目标 IP", self.server_var, 0, 0),
-            ("端口", self.port_var, 0, 2),
-            ("协议", self.protocol_var, 0, 4),
-            ("Syslog 格式", self.format_var, 1, 0),
-            ("Facility", self.facility_var, 1, 2),
-            ("主机名", self.hostname_var, 1, 4),
-            ("AppName", self.app_name_var, 2, 0),
+            ("目标 IP", self.server_var, 0, 0),
+            ("端 口", self.port_var, 0, 2),
+            ("协议类型", self.protocol_var, 0, 4),
+            ("日志格式", self.format_var, 1, 0),
+            ("日志来源", self.facility_var, 1, 2),
+            ("主机名称", self.hostname_var, 1, 4),
+            ("程序名称", self.app_name_var, 2, 0),
             ("最低级别(0-4)", self.min_level_var, 2, 2),
             ("轮询秒数", self.poll_var, 2, 4),
         ]
